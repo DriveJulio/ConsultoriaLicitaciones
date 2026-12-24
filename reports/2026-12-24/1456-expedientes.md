@@ -1,0 +1,3 @@
+# Control de expedientes — 2026-12-24 14:56
+
+_No hay expedientes activos en config/expedientes.yaml._
